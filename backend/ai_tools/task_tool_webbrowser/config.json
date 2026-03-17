@@ -1,0 +1,8 @@
+{
+  "name": "task_tool_webbrowser",
+  "description": "网页浏览器自动化工具，支持网页截图、网页操作、元素交互等功能",
+  "version": "1.0.0",
+  "parameters": {
+    "task": "任务描述，如：打开URL、截图、点击元素等"
+  }
+}

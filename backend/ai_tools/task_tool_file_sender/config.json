@@ -1,0 +1,9 @@
+{
+  "name": "task_tool_file_sender",
+  "description": "文件发送工具，将本地文件转换成服务端HTTP网址，方便用户下载或查看",
+  "version": "1.0.0",
+  "parameters": {
+    "file_path": "文件路径，支持相对路径和绝对路径",
+    "files": "文件列表"
+  }
+}

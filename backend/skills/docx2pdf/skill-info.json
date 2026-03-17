@@ -1,0 +1,8 @@
+{
+  "name": "docx2pdf",
+  "description": "将 DOCX 格式的 Word 文档转换为 PDF 格式，支持批量转换",
+  "version": "1.0.0",
+  "author": "AI Assistant",
+  "entry": "main.py",
+  "dependencies": ["docx2pdf"]
+}

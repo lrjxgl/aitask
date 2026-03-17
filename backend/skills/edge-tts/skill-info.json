@@ -1,0 +1,9 @@
+{
+  "name": "edge-tts",
+  "version": "2.0.0",
+  "description": "文字转语音功能，可以使用微软 Edge 语音将文字转换为音频文件。支持多种语音、语言、语速和音调调节。",
+  "author": "Clawdbot",
+  "license": "MIT",
+  "keywords": ["tts", "语音", "文字转语音", "text-to-speech", "朗读", "配音", "语音合成"]
+  
+}

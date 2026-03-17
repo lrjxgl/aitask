@@ -1,0 +1,7 @@
+{
+  "name": "pdf-generator",
+  "description": "根据用户需求使用AI生成Markdown文档并转换为PDF",
+  "keywords": ["pdf", "生成", "文档", "markdown", "AI"],
+  "version": "1.0.0",
+  "main": "main.py"
+}
